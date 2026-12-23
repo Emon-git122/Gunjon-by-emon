@@ -16,13 +16,13 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-       - uses: subosito/flutter-action@v2
+      - uses: subosito/flutter-action@v2
         with:
           channel: stable
           flutter-version: 3.24.5
 
       - name: Create android project files
-        run: flutter create --platforms=android --project-name gunjon --org com.emon .     
+        run: flutter create --platforms=android --project-name gunjon --org com.emon .
 
       - name: Get packages
         run: flutter pub get
